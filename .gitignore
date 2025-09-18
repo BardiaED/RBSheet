@@ -1,0 +1,21 @@
+# Virtual Environment
+# Ignores the entire 'venv' folder, which contains installed packages.
+venv/
+
+# Database
+# Ignores your local development database file.
+db.sqlite3
+*.sqlite3
+
+# Python cache
+# Ignores temporary files that Python generates.
+__pycache__/
+*.pyc
+
+# VS Code settings
+# Ignores the folder where VS Code stores its workspace settings.
+.vscode/
+
+# User-uploaded files
+# Ignores the folder where your app creates its text files.
+user_files/
